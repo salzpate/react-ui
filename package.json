@@ -56,7 +56,7 @@
   },
   "devDependencies": {
     "@storybook/addon-docs": "^10.6.3",
-    "@storybook/nextjs": "^10.6.3",
+    "@storybook/nextjs": "^11.0.5",
     "@storybook/nextjs-vite": "^10.6.3",
     "@tailwindcss/cli": "^4.3.3",
     "@tailwindcss/postcss": "^4.3.3",
