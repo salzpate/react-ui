@@ -1,27 +1,25 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import HeadlineTextElement from '../src/components/HeadlineTextElement/HeadlineTextElement';
-
 import imageFile from '../public/test.jpg';
 
-const meta: Meta<typeof HeadlineTextElement> = {
+const meta = preview.meta({
   title: 'Components/Commons/HeadlineTextElement',
   component: HeadlineTextElement,
-} satisfies Meta<typeof HeadlineTextElement>;
+});
 
 export default meta;
-type Story = StoryObj<typeof HeadlineTextElement>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     headline: 'Headline',
     children: 'Content',
   },
-};
+});
 
-export const WithImageSource: Story = {
+export const WithImageSource = meta.story({
   args: {
     headline: 'Headline',
     children: 'Content',
     imgSrc: imageFile,
   },
-};
+});

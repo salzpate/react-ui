@@ -1,7 +1,7 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import PageSection from '../src/components/PageSection/PageSection';
 
-const meta: Meta<typeof PageSection> = {
+const meta = preview.meta({
   title: 'Components/Commons/PageSection',
   component: PageSection,
   argTypes: {
@@ -15,30 +15,29 @@ const meta: Meta<typeof PageSection> = {
       control: { type: 'boolean' },
     },
   },
-} satisfies Meta<typeof PageSection>;
+});
 
 export default meta;
-type Story = StoryObj<typeof PageSection>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     id: 'id1',
     headline: 'Headline 1',
   },
-};
+});
 
-export const WithSubSection: Story = {
+export const WithSubSection = meta.story({
   args: {
     id: 'id2',
     headline: 'Headline 2',
     subSection: true,
   },
-};
+});
 
-export const WithClassName: Story = {
+export const WithClassName = meta.story({
   args: {
     id: 'id3',
     headline: 'Headline 3',
     className: 'bg-blue-500',
   },
-};
+});

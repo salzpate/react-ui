@@ -1,17 +1,16 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import FooterLink from '../src/components/Footer/FooterLink/FooterLink';
 
-const meta: Meta<typeof FooterLink> = {
+const meta = preview.meta({
   title: 'Components/Footer/FooterLink',
   component: FooterLink,
-} satisfies Meta<typeof FooterLink>;
+});
 
 export default meta;
-type Story = StoryObj<typeof FooterLink>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     href: '/',
     children: 'Content',
   },
-};
+});

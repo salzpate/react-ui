@@ -1,17 +1,16 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import PageLink from '../src/components/PageLink/PageLink';
 
-const meta: Meta<typeof PageLink> = {
+const meta = preview.meta({
   title: 'Components/Commons/PageLink',
   component: PageLink,
-} satisfies Meta<typeof PageLink>;
+});
 
 export default meta;
-type Story = StoryObj<typeof PageLink>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     href: 'www.salzpaten.de',
     children: 'Link',
   },
-};
+});

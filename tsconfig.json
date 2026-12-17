@@ -15,8 +15,6 @@
     "jsx": "react-jsx",
 
     /* Library mode */
-    "declaration": true,
-    "declarationMap": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "forceConsistentCasingInFileNames": true,

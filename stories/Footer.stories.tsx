@@ -1,15 +1,14 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import Footer from '../src/components/Footer/Footer/Footer';
 
-const meta: Meta<typeof Footer> = {
+const meta = preview.meta({
   title: 'Components/Footer/Footer',
   component: Footer,
-} satisfies Meta<typeof Footer>;
+});
 
 export default meta;
-type Story = StoryObj<typeof Footer>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     text: '(c) Ronny Krammer',
     menuItems: [
@@ -33,4 +32,4 @@ export const Default: Story = {
       },
     ],
   },
-};
+});

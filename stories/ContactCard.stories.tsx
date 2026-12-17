@@ -1,23 +1,22 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import ContactCard from '../src/components/Contact/ContactCard/ContactCard';
 import imageFile from '../public/test.jpg';
 
-const meta: Meta<typeof ContactCard> = {
+const meta = preview.meta({
   title: 'Components/Contact/ContactCard',
   component: ContactCard,
-};
+});
 
 export default meta;
-type Story = StoryObj<typeof ContactCard>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     name: 'Contact Name',
     imageSrc: imageFile,
   },
-};
+});
 
-export const Full: Story = {
+export const Full = meta.story({
   args: {
     className: '',
     email: 'info@test.com',
@@ -31,4 +30,4 @@ export const Full: Story = {
     position: 'Position',
     imageSrc: imageFile,
   },
-};
+});

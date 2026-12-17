@@ -1,25 +1,24 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import DisplayMore from '../src/components/DisplayMore/DisplayMore';
 
-const meta: Meta<typeof DisplayMore> = {
+const meta = preview.meta({
   title: 'Components/Commons/DisplayMore',
   component: DisplayMore,
-} satisfies Meta<typeof DisplayMore>;
+});
 
 export default meta;
-type Story = StoryObj<typeof DisplayMore>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     id: 'id1',
     children: 'Content',
   },
-};
+});
 
-export const WithClassName: Story = {
+export const WithClassName = meta.story({
   args: {
     id: 'id3',
     children: 'Content',
     className: 'bg-gray-200',
   },
-};
+});

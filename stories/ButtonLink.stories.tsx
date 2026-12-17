@@ -1,17 +1,16 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import ButtonLink from '../src/components/ButtonLink/ButtonLink';
 
-const meta: Meta<typeof ButtonLink> = {
+const meta = preview.meta({
   title: 'Components/Commons/ButtonLink',
   component: ButtonLink,
-} satisfies Meta<typeof ButtonLink>;
+});
 
 export default meta;
-type Story = StoryObj<typeof ButtonLink>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     href: 'www.salzpaten.de',
     children: 'Link',
   },
-};
+});

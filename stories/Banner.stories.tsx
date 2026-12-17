@@ -1,38 +1,37 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import Banner from '../src/components/Banner/Banner';
 
-const meta: Meta<typeof Banner> = {
+const meta = preview.meta({
   title: 'Components/Commons/Banner',
   component: Banner,
-} satisfies Meta<typeof Banner>;
+});
 
 export default meta;
-type Story = StoryObj<typeof Banner>;
 
-export const WithInfo: Story = {
+export const WithInfo = meta.story({
   args: {
     type: 'info',
     children: 'Info Banner',
   },
-};
+});
 
-export const WithSuccess: Story = {
+export const WithSuccess = meta.story({
   args: {
     type: 'success',
     children: 'Success Banner',
   },
-};
+});
 
-export const WithWarning: Story = {
+export const WithWarning = meta.story({
   args: {
     type: 'warning',
     children: 'Warning Banner',
   },
-};
+});
 
-export const WithError: Story = {
+export const WithError = meta.story({
   args: {
     type: 'error',
     children: 'Error Banner',
   },
-};
+});

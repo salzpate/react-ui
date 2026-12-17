@@ -1,26 +1,25 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
-import MoreLink from '../src/components/MoreLink/MoreLink';
+import { preview } from '../.storybook/preview';
 import imageFile from '../public/test.jpg';
+import MoreLink from '../src/components/MoreLink/MoreLink';
 
-const meta: Meta<typeof MoreLink> = {
+const meta = preview.meta({
   title: 'Components/Commons/MoreLink',
   component: MoreLink,
-} satisfies Meta<typeof MoreLink>;
+});
 
 export default meta;
-type Story = StoryObj<typeof MoreLink>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     href: '/',
     headline: 'Headline 1',
   },
-};
+});
 
-export const WithImageSource: Story = {
+export const WithImageSource = meta.story({
   args: {
     href: '/',
     headline: 'Headline 1',
     imgSrc: imageFile,
   },
-};
+});

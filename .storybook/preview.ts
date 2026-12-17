@@ -1,8 +1,7 @@
-import type { Preview } from '@storybook/nextjs-vite';
-
+import { definePreview } from '@storybook/nextjs-vite';
 import '../styles/globals.css';
-
-const preview: Preview = {
+export const preview = definePreview({
+  addons: [],
   parameters: {
     actions: { argTypesRegex: '^on.*' },
     backgrounds: {
@@ -16,6 +15,5 @@ const preview: Preview = {
     backgrounds: { value: 'light' },
   },
   tags: ['autodocs'],
-};
-
+});
 export default preview;

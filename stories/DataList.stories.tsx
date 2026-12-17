@@ -1,17 +1,16 @@
-import { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { preview } from '../.storybook/preview';
 import DataList from '../src/components/DataList/DataList';
 
-const meta: Meta<typeof DataList> = {
+const meta = preview.meta({
   title: 'Components/Commons/DataList',
   component: DataList,
-};
+});
 
 export default meta;
-type Story = StoryObj<typeof DataList>;
 
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     headline: 'id1',
     children: 'Content',
   },
-};
+});
