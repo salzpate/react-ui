@@ -1,6 +1,6 @@
 import { preview } from '../.storybook/preview';
-import HeadlineTextElement from '../src/components/HeadlineTextElement/HeadlineTextElement';
 import imageFile from '../public/test.jpg';
+import HeadlineTextElement from '../src/components/HeadlineTextElement/HeadlineTextElement';
 
 const meta = preview.meta({
   title: 'Components/Commons/HeadlineTextElement',

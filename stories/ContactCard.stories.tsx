@@ -1,6 +1,6 @@
 import { preview } from '../.storybook/preview';
-import ContactCard from '../src/components/Contact/ContactCard/ContactCard';
 import imageFile from '../public/test.jpg';
+import ContactCard from '../src/components/Contact/ContactCard/ContactCard';
 
 const meta = preview.meta({
   title: 'Components/Contact/ContactCard',
