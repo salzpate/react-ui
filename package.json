@@ -12,7 +12,9 @@
     "url": "https://github.com/salzpate/react-ui.git"
   },
   "module": "dist/react-ui.js",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -55,8 +57,8 @@
     "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
-    "@storybook/addon-docs": "^11.0.7",
-    "@storybook/nextjs-vite": "^11.0.7",
+    "@storybook/addon-docs": "^11.1.2",
+    "@storybook/nextjs-vite": "^11.1.2",
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/vite": "^4.3.5",
@@ -67,34 +69,33 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-simple-import-sort": "^14.0.0",
-    "eslint-plugin-storybook": "^11.0.7",
+    "eslint-plugin-storybook": "^11.1.2",
     "husky": "^9.1.7",
     "jsdom": "^31.3.0",
     "next": "^16.5.3",
     "postcss": "^8.5.35",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "storybook": "^11.0.7",
-    "stylelint": "^18.2.0",
+    "storybook": "^11.1.2",
+    "stylelint": "^18.3.0",
     "stylelint-config-recommended": "^19.1.0",
     "stylelint-order": "^9.0.0",
     "stylelint-prettier": "^5.1.0",
     "tailwindcss": "^4.3.5",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^6.0.3",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vite-plugin-dts": "^5.1.2",
     "vitest": "^5.1.2"
   },
   "optionalDependencies": {
-    "@parcel/watcher-linux-x64-glibc": "^2.6.0",
-    "@rollup/rollup-linux-x64-gnu": "^4.65.0"
+    "@parcel/watcher-linux-x64-glibc": "^2.6.0"
   }
 }
